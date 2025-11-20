@@ -1,0 +1,37 @@
+.analytics-card {
+  background: white;
+  width: 100%;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.month-select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.chart-scroll {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.chart-container {
+  width: 900px; /* required for horizontal scroll */
+  height: 300px;
+}
